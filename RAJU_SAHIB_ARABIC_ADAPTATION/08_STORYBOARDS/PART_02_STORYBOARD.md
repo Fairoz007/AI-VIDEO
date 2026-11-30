@@ -1,0 +1,15 @@
+# PART 02 STORYBOARD & GOOGLE FLOW PROMPTS (`9:16` Vertical)
+
+**Target:** 9 shots × 8s (`Omni 1.2 Flash`, 720p, 9:16, `x1` = ~24 credits/shot)
+
+| Shot ID | Scene | Dur | Characters | Ref Image | Framing & Camera | Flow Video Prompt (9:16) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `P02-01` | SC01 | 8s | Sheru, Tiger, Croc, Bear, Wolf | `sheru_master_reference.png` | Wide luxury living room | Realistic 3D animated crime-drama, 9:16 vertical. Opulent mansion living room. White lion Sheru Bhai lounges shirtless on a red velvet sofa wearing sunglasses and a gold "S" chain, across from a tiger, crocodile, bear, and wolf seated in traditional formal wear. |
+| `P02-02` | SC01 | 8s | Sheru Bhai | `sheru_expressions_closeup.png` | Medium close-up on sofa | Realistic 3D animated crime-drama, 9:16 vertical. Sheru Bhai on the red velvet sofa counts off on three fingers with a mocking, arrogant laugh, then waves dismissively. |
+| `P02-03` | SC01 | 8s | Sheru Bhai, Bull | `sheru_master_reference.png` | Medium two-shot | Realistic 3D animated crime-drama, 9:16 vertical. A muscular black bull bodyguard in a dark tactical polo and sunglasses hands a ringing smartphone to Sheru Bhai on the sofa. |
+| `P02-04` | SC02 | 8s | Vicky, Goat | — | Medium office shot | Realistic 3D animated crime-drama, 9:16 vertical. Executive office with "KHANSA TRADING" on the dark wood wall. Youthful monkey Vicky in a cream suit with an ornate golden mechanical gauntlet on his LEFT hand lights a cigar while a nervous goat assistant holds a clipboard. |
+| `P02-05` | SC03 | 8s | Raju, Karumban | `raju_master_reference.png` | Tracking shot in marble lobby | Realistic 3D animated crime-drama, 9:16 vertical. Grand marble corporate lobby of Khansa Trading. Towering gorilla Karumban walks beside lean chimpanzee Raju in his olive shirt and charcoal trousers. |
+| `P02-06` | SC03 | 8s | Raju, Karumban, Vicky | `raju_master_reference.png` | Three-shot confrontation | Realistic 3D animated crime-drama, 9:16 vertical. Cream-suited monkey Vicky leans against a dark marble desk, golden mechanical LEFT hand visible, sizing up Raju with a smug smirk while Karumban introduces them. |
+| `P02-07` | SC04 | 8s | Raju, Karumban | `rajan_master_reference.png`, `raju_master_reference.png` | Wide study reveal | Realistic 3D animated crime-drama, 9:16 vertical. Mahogany executive study dominated by a huge framed oil portrait of mature golden-brown lion Rajan Sahib. Raju looks up at the portrait in quiet awe. |
+| `P02-08` | SC04 | 8s | Raju, Karumban | `raju_master_reference.png` | Medium close-up desk | Realistic 3D animated crime-drama, 9:16 vertical. Karumban opens a desk drawer and hands Raju a thick manila folder labeled "RAJU"; Raju takes it with a serious, determined look. |
+| `P02-09` | SC05 | 8s | Raju, Wolf | `raju_master_reference.png` | Over-the-shoulder from SUV | Realistic 3D animated crime-drama, 9:16 vertical. View from inside a parked black Land Cruiser SUV: a grey wolf in a black t-shirt holds a phone to his ear, watching Raju walk back into his tea shop carrying the file. |

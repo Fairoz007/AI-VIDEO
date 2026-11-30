@@ -1,0 +1,15 @@
+# PART 01 STORYBOARD & GOOGLE FLOW PROMPTS (`9:16` Vertical)
+
+**Target:** 9 shots × 8s (`Omni 1.2 Flash`, 720p, 9:16, `x1` = ~24 credits/shot)
+
+| Shot ID | Scene | Dur | Characters | Ref Image | Framing & Camera | Flow Video Prompt (9:16) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `P01-01` | SC01 | 8s | Young Raju, Young Sheru | `raju_master_reference.png`, `sheru_master_reference.png` | Medium two-shot, courtyard | Realistic 3D animated crime-drama, 9:16 vertical. Warm sunlit traditional courtyard, 18 years ago. A young chimpanzee boy and a young white lion cub boy sit on the stone floor playing with wooden toy cargo ships. Nostalgic golden light. |
+| `P01-02` | SC02 | 8s | Raju, Goat, Buffalo | `raju_master_reference.png` | Medium shot, tea shop | Realistic 3D animated crime-drama, 9:16 vertical. Morning at a rustic roadside tea shop. Raju in dark olive shirt and brown apron pours hot tea. On a wooden bench, an elderly goat in glasses reads a newspaper beside a buffalo sipping tea. |
+| `P01-03` | SC02 | 8s | Raju, Daughter | `raju_master_reference.png` | Medium tracking shot | Realistic 3D animated crime-drama, 9:16 vertical. A young chimpanzee girl in a blue-and-white school uniform with a red backpack runs happily into the tea shop; Raju smiles warmly and kneels to hug her. |
+| `P01-04` | SC03 | 8s | Karumban | — | Low-angle arrival | Realistic 3D animated crime-drama, 9:16 vertical. A sleek black Mercedes stops abruptly in front of the tea shop, kicking up dust. A towering dark gorilla in an all-black suit steps out with stoic authority. |
+| `P01-05` | SC03 | 8s | Raju, Karumban | `raju_master_reference.png` | Tight two-shot confrontation | Realistic 3D animated crime-drama, 9:16 vertical. Raju angrily grabs the black suit lapels of the towering gorilla Karumban outside the tea shop; Karumban remains completely calm and unmoved. |
+| `P01-06` | SC03 | 8s | Raju, Karumban | `raju_expressions_closeup.png`, `sheru_master_reference.png` | Close-up on phone & reaction | Realistic 3D animated crime-drama, 9:16 vertical. Karumban holds up a smartphone showing a photo of white lion Sheru Bhai in a white suit; close-up of Raju's shocked, conflicted expression. |
+| `P01-07` | SC03 | 8s | Young Raju, Rajan | `rajan_master_reference.png` | Flashback wide shot | Realistic 3D animated crime-drama, 9:16 vertical. Warm sepia flashback. Young chimpanzee boy weeps on a dirt road as mature golden-brown lion Rajan Sahib in dark suit and silk scarf walks away toward a waiting black sedan. |
+| `P01-08` | SC04 | 8s | Raju | `raju_master_reference.png` | Medium close-up, night room | Realistic 3D animated crime-drama, 9:16 vertical. Dimly lit modest room at night. Raju sits on his bed staring at a black-and-gold "KHANSA TRADING" business card, then raises a smartphone to his ear. |
+| `P01-09` | SC05 | 8s | Sheru Bhai | `sheru_master_reference.png` | Interior car night close-up | Realistic 3D animated crime-drama, 9:16 vertical. Backseat of a Rolls-Royce at night, city lights passing outside the window. White lion Sheru Bhai in ivory suit and dark sunglasses listens to an urgent phone call with a cold expression. |

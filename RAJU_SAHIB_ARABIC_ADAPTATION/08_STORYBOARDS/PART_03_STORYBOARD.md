@@ -1,0 +1,16 @@
+# PART 03 STORYBOARD & GOOGLE FLOW PROMPTS (`9:16` Vertical)
+
+**Target:** 10 shots × 8s (`Omni 1.2 Flash`, 720p, 9:16, `x1` = ~24 credits/shot)
+
+| Shot ID | Scene | Dur | Characters | Ref Image | Framing & Camera | Flow Video Prompt (9:16) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `P03-01` | SC01 | 8s | Raju, Wolf | `raju_master_reference.png` | Medium shot, tea shop sink | Realistic 3D animated crime-drama, 9:16 vertical. Morning inside Raju's rustic tea shop. Raju splashes water on his face at a metal sink while a muscular grey wolf in a black tactical t-shirt stands menacingly in the sunlit doorway behind him. |
+| `P03-02` | SC01 | 8s | Raju, Wolf | `raju_action_pose.png` | Dynamic action close-up | Realistic 3D animated crime-drama, 9:16 vertical. The wolf grabs Raju's collar and slams him onto the counter; Raju grabs a steaming steel tea kettle and splashes scalding tea into the wolf's face. |
+| `P03-03` | SC01 | 8s | Raju, Wolf | `raju_expressions_closeup.png` | Impact slow-motion | Realistic 3D animated crime-drama, 9:16 vertical. Close-up impact shot: the wolf lands a heavy punch on Raju's jaw, sending sweat and dust flying in dramatic slow motion. |
+| `P03-04` | SC02 | 8s | Bala | — | Medium back/front tech room | Realistic 3D animated crime-drama, 9:16 vertical. Dark high-tech surveillance room lit by glowing green and cyan multi-monitor displays. Anthropomorphic tabby cat Bala wearing dark glasses and comms headphones types on a keyboard. |
+| `P03-05` | SC02 | 8s | Vicky | — | Medium office shot | Realistic 3D animated crime-drama, 9:16 vertical. Cream-suited monkey Vicky with golden mechanical LEFT hand stands by a laser printer in his office, picking up a freshly printed investigation report with Raju's photo. |
+| `P03-06` | SC03 | 8s | Vicky, Karumban | — | Medium two-shot desk | Realistic 3D animated crime-drama, 9:16 vertical. Vicky places the printed "INVESTIGATION REPORT: RAJU - MUMBAI 2019" on the desk in front of towering gorilla Karumban, who reads it with narrowed eyes. |
+| `P03-07` | SC04 | 8s | Malik Bhai, Sanjay | — | Medium warehouse flashback | Realistic 3D animated crime-drama, 9:16 vertical. Gritty Mumbai 2019 warehouse, warm tungsten lighting. A nervous pig in a maroon floral shirt and gold chains pleads across a cash-covered desk with a stern brown bear boss in a cream shirt. |
+| `P03-08` | SC04 | 8s | Raju, Sanjay, Malik | `raju_master_reference.png` | Low-angle entrance | Realistic 3D animated crime-drama, 9:16 vertical. Raju in a sharp oxblood-red leather jacket over a patterned shirt lifts the metal warehouse shutter and strides in intimidatingly toward the desk. |
+| `P03-09` | SC04 | 8s | Raju, Sanjay | `raju_master_reference.png` | Intense close-up | Realistic 3D animated crime-drama, 9:16 vertical. Raju slams the pig Sanjay's head onto the desk, holding him down with a cold, ruthless stare, then lights a cigarette as Sanjay sprints out. |
+| `P03-10` | SC05 | 8s | Raju, Wolf | `raju_action_pose.png` | Heroic slow-motion vault | Realistic 3D animated crime-drama, 9:16 vertical. Present day tea shop. Raju's hand grips the weathered wooden counter; he vaults cleanly back over it in slow motion, eyes locked on the wolf, ready to fight. |
