@@ -8,3 +8,7 @@
 | 2026-11-30 | Initial Inspection | — | — | 0 | 1,050 | Verified |
 | 2026-11-30 | `TSR-07` (`White_lion_turning_from_window`) | Video / `Omni 1.2 Flash` | `9:16`, `720p`, `8s`, `x1`, `sheru_action_pose.png` | 24 | 1,026 | Generated & Downloaded |
 | 2026-11-30 | `TSR-04` (`Lion_standing_at_syndicate_board`) | Video / `Omni 1.2 Flash` | `9:16`, `720p`, `8s`, `x1`, `rajan_master_reference.png` | 24 | 1,002 | Generated & Downloaded |
+| 2026-12-01 | Monthly Reset + 3 Char Sheets (`Karumban`, `Vicky`, `Bala`) | Image / `Nano Banana 2.1` | `16:9`, `x1` | 0 | 1,050 | Generated & Downloaded |
+| 2026-12-01 | `TSR-03` (`Gorilla_throws_hyena_on_crates`) | Video / `Omni 1.2 Flash` | `9:16`, `720p`, `8s`, `x1`, `karumban_master_reference.png` | 24 | 1,026 | Generated & Downloaded |
+| 2026-12-01 | `P01-04`, `P01-07`, `P01-09`, `P02-01`, `P02-02`, `P02-03` (Batch 1) | Video / `Omni 1.2 Flash` | `9:16`, `720p`, `8s`, `x1`, non-Raju refs | 120 | 906 | Generated & Downloaded |
+| 2026-12-01 | `P02-04`, `P03-04`, `P03-05`, `P03-06`, `P03-07` (Batch 2) | Video / `Omni 1.2 Flash` | `9:16`, `720p`, `8s`, `x1`, non-Raju refs | 120 | 786 | Generated & Downloaded |
