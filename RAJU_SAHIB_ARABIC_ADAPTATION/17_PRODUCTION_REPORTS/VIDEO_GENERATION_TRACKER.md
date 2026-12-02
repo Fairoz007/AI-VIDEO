@@ -31,8 +31,13 @@
 | Part 2 | `P02-07` | `raju_flow_turnaround.png`, `rajan_master_reference.png`, `karumban_master_reference.png` | **Completed** | `11_GENERATED_VIDEO_CLIPS/PART_02/P02-07_rajan_portrait.mp4` | **Pending QC** | Generated in Flow |
 | Part 2 | `P02-08` | `raju_flow_turnaround.png`, `karumban_master_reference.png` | **Completed** | `11_GENERATED_VIDEO_CLIPS/PART_02/P02-08_raju_folder.mp4` | **Pending QC** | Generated in Flow |
 | Part 2 | `P02-09` | `raju_flow_turnaround.png` | **Completed** | `11_GENERATED_VIDEO_CLIPS/PART_02/P02-09_wolf_suv_watch.mp4` | **Pending QC** | Generated in Flow |
-| Part 3 | `P03-01`–`P03-03`, `P03-08`–`P03-10` | `raju_*` | Pending Upload | — | Pending | Needs `raju_*.png` in Flow |
+| Part 3 | `P03-01` | `raju_flow_turnaround.png` | **Completed** | `11_GENERATED_VIDEO_CLIPS/PART_03/P03-01_raju_wolf_sink.mp4` | **Pending QC** | Generated in Flow |
+| Part 3 | `P03-02` | `raju_flow_turnaround.png` | **Completed** | `11_GENERATED_VIDEO_CLIPS/PART_03/P03-02_raju_scalding_tea.mp4` | **Pending QC** | Generated in Flow |
+| Part 3 | `P03-03` | `raju_flow_turnaround.png` | **Completed** | `11_GENERATED_VIDEO_CLIPS/PART_03/P03-03_wolf_punch_slowmo.mp4` | **Pending QC** | Generated in Flow |
 | Part 3 | `P03-04` | `bala_master_reference.png` | **Completed** | `11_GENERATED_VIDEO_CLIPS/PART_03/P03-04_bala_surveillance.mp4` | **Pending QC** | Generated in Flow |
 | Part 3 | `P03-05` | `vicky_master_reference.png` | **Completed** | `11_GENERATED_VIDEO_CLIPS/PART_03/P03-05_vicky_printer.mp4` | **Pending QC** | Generated in Flow |
 | Part 3 | `P03-06` | `vicky_master_reference.png`, `karumban_master_reference.png` | **Completed** | `11_GENERATED_VIDEO_CLIPS/PART_03/P03-06_vicky_karumban_report.mp4` | **Pending QC** | Generated in Flow |
 | Part 3 | `P03-07` | None (text-to-video) | **Completed** | `11_GENERATED_VIDEO_CLIPS/PART_03/P03-07_mumbai_2019_flashback.mp4` | **Pending QC** | Generated in Flow |
+| Part 3 | `P03-08` | `raju_flow_turnaround.png` | **Completed** | `11_GENERATED_VIDEO_CLIPS/PART_03/P03-08_raju_mumbai_entrance.mp4` | **Pending QC** | Generated in Flow |
+| Part 3 | `P03-09` | `raju_flow_turnaround.png` | **Completed** | `11_GENERATED_VIDEO_CLIPS/PART_03/P03-09_raju_slams_sanjay.mp4` | **Pending QC** | Generated in Flow |
+| Part 3 | `P03-10` | `raju_flow_turnaround.png` | **Completed** | `11_GENERATED_VIDEO_CLIPS/PART_03/P03-10_raju_counter_vault.mp4` | **Pending QC** | Generated in Flow |
