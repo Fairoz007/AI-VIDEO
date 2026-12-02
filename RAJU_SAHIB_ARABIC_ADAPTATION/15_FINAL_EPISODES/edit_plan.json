@@ -1,0 +1,302 @@
+{
+  "project": "RAJU_SAHIB_ARABIC",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "scratch_audio": "stripped",
+  "episodes": {
+    "TEASER": {
+      "clip_count": 8,
+      "clips": [
+        "11_GENERATED_VIDEO_CLIPS/TEASER/TSR-01_raju_chai_stall.mp4",
+        "11_GENERATED_VIDEO_CLIPS/TEASER/TSR-02_raju_karumban_road.mp4",
+        "11_GENERATED_VIDEO_CLIPS/TEASER/TSR-03_karumban_dockyard.mp4",
+        "11_GENERATED_VIDEO_CLIPS/TEASER/TSR-04_rajan_boardroom.mp4",
+        "11_GENERATED_VIDEO_CLIPS/TEASER/TSR-05_raju_warehouse_fight.mp4",
+        "11_GENERATED_VIDEO_CLIPS/TEASER/TSR-06_raju_pistol_reveal.mp4",
+        "11_GENERATED_VIDEO_CLIPS/TEASER/TSR-07_sheru_penthouse.mp4",
+        "11_GENERATED_VIDEO_CLIPS/TEASER/TSR-08_sheru_raju_call.mp4"
+      ],
+      "subtitle_count": 8,
+      "subtitles": [
+        {
+          "index": "1",
+          "start": "00:00:00,500",
+          "end": "00:00:07,500",
+          "text": "‏كان عالمُ راجو صغيراً... مقهى شاي متواضع، وابنتُه."
+        },
+        {
+          "index": "2",
+          "start": "00:00:08,500",
+          "end": "00:00:15,500",
+          "text": "‏لكن في تلك الحياة، كان هناك شخصٌ غائبٌ منذ ثمانية عشر عاماً... والده، راجان."
+        },
+        {
+          "index": "3",
+          "start": "00:00:16,500",
+          "end": "00:00:23,500",
+          "text": "‏ولكن بعد ثمانية عشر عاماً، بدأ البعضُ يبحث عن راجان من جديد."
+        },
+        {
+          "index": "4",
+          "start": "00:00:24,500",
+          "end": "00:00:31,500",
+          "text": "‏من جلسوا على الطاولة نفسها عادوا يتبادلون النظرات الحذرة... راجان صاحب."
+        },
+        {
+          "index": "5",
+          "start": "00:00:32,500",
+          "end": "00:00:39,500",
+          "text": "‏لم يذهب راجو باحثاً عن الإجابة... بل كانت الإجابةُ هي من جاءت تبحث عنه."
+        },
+        {
+          "index": "6",
+          "start": "00:00:40,500",
+          "end": "00:00:47,500",
+          "text": "‏راجو: اسمي راجو... ولد راجان الوحيد... راجو صاحب."
+        },
+        {
+          "index": "7",
+          "start": "00:00:48,500",
+          "end": "00:00:55,500",
+          "text": "‏شيرو بهاي: قول حق هالقرود... خلّهم يلعبون فوق الشجر أحسن لهم!"
+        },
+        {
+          "index": "8",
+          "start": "00:00:56,500",
+          "end": "00:01:03,500",
+          "text": "‏راجو: اللي جاي يحط سعر لغرورك... راجو صاحب."
+        }
+      ],
+      "output": "15_FINAL_EPISODES/RAJU_SAHIB_ARABIC_TEASER_1080x1920.mp4"
+    },
+    "PART_01": {
+      "clip_count": 9,
+      "clips": [
+        "11_GENERATED_VIDEO_CLIPS/PART_01/P01-01_young_raju_sheru.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_01/P01-02_raju_tea_shop.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_01/P01-03_raju_daughter.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_01/P01-04_karumban_arrival.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_01/P01-05_raju_karumban_lapels.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_01/P01-06_raju_phone_shock.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_01/P01-07_rajan_flashback.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_01/P01-08_raju_night_call.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_01/P01-09_sheru_rollsroyce.mp4"
+      ],
+      "subtitle_count": 10,
+      "subtitles": [
+        {
+          "index": "1",
+          "start": "00:00:00,500",
+          "end": "00:00:04,000",
+          "text": "‏شيرو الصغير: أقول راجو، شو خطتك يوم تكبر؟"
+        },
+        {
+          "index": "2",
+          "start": "00:00:04,100",
+          "end": "00:00:07,500",
+          "text": "‏راجو الصغير: أبي أصير تاجر أكبر من أبوك... أبنيها بنفسي."
+        },
+        {
+          "index": "3",
+          "start": "00:00:08,500",
+          "end": "00:00:15,500",
+          "text": "‏الماعز: تسمع؟ الخبر يقول إن شاحنات مجموعة خانسا كلها وقفت!"
+        },
+        {
+          "index": "4",
+          "start": "00:00:16,500",
+          "end": "00:00:23,500",
+          "text": "‏ابنة راجو: يبه!"
+        },
+        {
+          "index": "5",
+          "start": "00:00:24,500",
+          "end": "00:00:31,500",
+          "text": "‏كارومبان: عندي كلام مهم وياك بخصوص راجان صاحب."
+        },
+        {
+          "index": "6",
+          "start": "00:00:32,500",
+          "end": "00:00:39,500",
+          "text": "‏راجو: ما بيني وبينه أي علاقة! لا ترد تدوره عندي مرة ثانية!"
+        },
+        {
+          "index": "7",
+          "start": "00:00:40,500",
+          "end": "00:00:47,500",
+          "text": "‏كارومبان: تذكر هذا؟ آخر واحد شافوه مع راجان صاحب كان شيرو بهاي."
+        },
+        {
+          "index": "8",
+          "start": "00:00:48,500",
+          "end": "00:00:55,500",
+          "text": "‏راجو الصغير: يبه، لا تروح! خذنا وياك!"
+        },
+        {
+          "index": "9",
+          "start": "00:00:56,500",
+          "end": "00:01:03,500",
+          "text": "‏راجو: كارومبا... في أشياء لازم أعرفها."
+        },
+        {
+          "index": "10",
+          "start": "00:01:04,500",
+          "end": "00:01:11,500",
+          "text": "‏المتصل: شيرو، كرسي راجان صاحب ما يصير يظل فاضي... وخلاص حددوا الشخص."
+        }
+      ],
+      "output": "15_FINAL_EPISODES/RAJU_SAHIB_ARABIC_PART_01_1080x1920.mp4"
+    },
+    "PART_02": {
+      "clip_count": 9,
+      "clips": [
+        "11_GENERATED_VIDEO_CLIPS/PART_02/P02-01_sheru_mansion.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_02/P02-02_sheru_mocking.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_02/P02-03_bull_phone.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_02/P02-04_vicky_office.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_02/P02-05_khansa_lobby.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_02/P02-06_vicky_raju_meet.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_02/P02-07_rajan_portrait.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_02/P02-08_raju_folder.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_02/P02-09_wolf_suv_watch.mp4"
+      ],
+      "subtitle_count": 9,
+      "subtitles": [
+        {
+          "index": "1",
+          "start": "00:00:00,500",
+          "end": "00:00:07,500",
+          "text": "‏النمر: شيرو بهاي، لازم تفكر في سالفة المستودع... جايينك بعرض ممتاز."
+        },
+        {
+          "index": "2",
+          "start": "00:00:08,500",
+          "end": "00:00:15,500",
+          "text": "‏شيرو بهاي: واحد قال مليون، والثاني مليار، والثالث تريليون! الكفة اللي يقعد فيها شيرو تظل الأثقل!"
+        },
+        {
+          "index": "3",
+          "start": "00:00:16,500",
+          "end": "00:00:23,500",
+          "text": "‏المتصل: بهاي، فيكي صاحب يحاول ياخذ منصب راجان... وكل البضاعة واقفة بالمينا."
+        },
+        {
+          "index": "4",
+          "start": "00:00:24,500",
+          "end": "00:00:31,500",
+          "text": "‏فيكي: الوريث الوحيد لراجان صاحب هو أنا... بلّغهم هالكلام."
+        },
+        {
+          "index": "5",
+          "start": "00:00:32,500",
+          "end": "00:00:39,500",
+          "text": "‏راجو: كارومبا، ما أبي أشوف أحد هني. قول لي اللي عندك وخلّصنا."
+        },
+        {
+          "index": "6",
+          "start": "00:00:40,500",
+          "end": "00:00:47,500",
+          "text": "‏كارومبان: هذا الابن الأكبر لراجان صاحب... راجو. وراجو، هذا فيكي... أخوك الصغير."
+        },
+        {
+          "index": "7",
+          "start": "00:00:48,500",
+          "end": "00:00:55,500",
+          "text": "‏راجو: وش تخربط إنت؟! أنا ما دريت إن عندي أخو أصلاً!"
+        },
+        {
+          "index": "8",
+          "start": "00:00:56,500",
+          "end": "00:01:03,500",
+          "text": "‏كارومبان: راجان صاحب وصّاني أعطيك هالملف لو صار له شي. فيه حقايق كثيرة ما تعرفها."
+        },
+        {
+          "index": "9",
+          "start": "00:01:04,500",
+          "end": "00:01:11,500",
+          "text": "‏الذئب: شفته... الريّال راجع المقهى ومعه الملف."
+        }
+      ],
+      "output": "15_FINAL_EPISODES/RAJU_SAHIB_ARABIC_PART_02_1080x1920.mp4"
+    },
+    "PART_03": {
+      "clip_count": 10,
+      "clips": [
+        "11_GENERATED_VIDEO_CLIPS/PART_03/P03-01_raju_wolf_sink.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_03/P03-02_raju_scalding_tea.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_03/P03-03_wolf_punch_slowmo.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_03/P03-04_bala_surveillance.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_03/P03-05_vicky_printer.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_03/P03-06_vicky_karumban_report.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_03/P03-07_mumbai_2019_flashback.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_03/P03-08_raju_mumbai_entrance.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_03/P03-09_raju_slams_sanjay.mp4",
+        "11_GENERATED_VIDEO_CLIPS/PART_03/P03-10_raju_counter_vault.mp4"
+      ],
+      "subtitle_count": 10,
+      "subtitles": [
+        {
+          "index": "1",
+          "start": "00:00:00,500",
+          "end": "00:00:07,500",
+          "text": "‏الذئب: لا عاد تدوس عتبة خانسا مرة ثانية... لو دخلت، ما راح تطلع حي."
+        },
+        {
+          "index": "2",
+          "start": "00:00:08,500",
+          "end": "00:00:15,500",
+          "text": "‏راجو: ما كنت تبي شاي؟ خلني أشربك إياه!"
+        },
+        {
+          "index": "3",
+          "start": "00:00:16,500",
+          "end": "00:00:23,500",
+          "text": "‏الذئب: انتهيت يا ولد!"
+        },
+        {
+          "index": "4",
+          "start": "00:00:24,500",
+          "end": "00:00:31,500",
+          "text": "‏فيكي: بالا، أبيك تبحث لي عن راجو... دوّر في الهند كلها."
+        },
+        {
+          "index": "5",
+          "start": "00:00:32,500",
+          "end": "00:00:39,500",
+          "text": "‏بالا: لقيت واحد مطابق للمواصفات... طرشت لك الملف بالإيميل."
+        },
+        {
+          "index": "6",
+          "start": "00:00:40,500",
+          "end": "00:00:47,500",
+          "text": "‏فيكي: سويت تحريات عن راجو... تفضل شوف يا كارومبا."
+        },
+        {
+          "index": "7",
+          "start": "00:00:48,500",
+          "end": "00:00:55,500",
+          "text": "‏مالك بهاي: صار لك ست أسابيع تعيد نفس هالكلام... الحين بيجيك راجو."
+        },
+        {
+          "index": "8",
+          "start": "00:00:56,500",
+          "end": "00:01:03,500",
+          "text": "‏راجو: يوم تاخذ الفلوس تكون شاطر، ويوم الترجيع تطلع المشاكل؟"
+        },
+        {
+          "index": "9",
+          "start": "00:01:04,500",
+          "end": "00:01:11,500",
+          "text": "‏راجو: عطيناك ست أسابيع يا سانجاي... الحين عندك ساعة وحدة بس."
+        },
+        {
+          "index": "10",
+          "start": "00:01:12,500",
+          "end": "00:01:19,500",
+          "text": "‏[تنتظر المعركة الحاسمة — ترقبوا الجزء الرابع]"
+        }
+      ],
+      "output": "15_FINAL_EPISODES/RAJU_SAHIB_ARABIC_PART_03_1080x1920.mp4"
+    }
+  }
+}
